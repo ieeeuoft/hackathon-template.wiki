@@ -1,5 +1,5 @@
 * [Home](https://github.com/ieeeuoft/hackathon-template/wiki)
-* [Getting Started](https://github.com/ieeeuoft/hackathon-template/wiki/Getting_Started)
+* [Getting Started](https://github.com/ieeeuoft/hackathon-template/wiki/Getting-Started)
 * [Testing](https://github.com/ieeeuoft/hackathon-template/wiki/Testing)
 * [Customization](https://github.com/ieeeuoft/hackathon-template/wiki/Customization)
 * [Forking This Template](https://github.com/ieeeuoft/hackathon-template/wiki/Forking-this-Template)
