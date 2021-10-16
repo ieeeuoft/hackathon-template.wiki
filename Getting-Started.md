@@ -66,7 +66,7 @@ In order to run the django and react development servers locally (or run tests),
 | REDIS_URI      |                                   | 172.17.0.1:6379/1 | Redis [URI](https://github.com/lettuce-io/lettuce-core/wiki/Redis-URI-and-connection-details#uri-syntax). `<host>:<port>/<database>`. |
 | **REACT_APP_DEV_SERVER_URL** | http://localhost:8000 |                 | Path to the django development server, used by React. Update the port if you aren't using the default 8000. |
 
-If you are using miniconda, you can add these to your environment such that each time you `conda activate skule_vote`, the variables will be sourced as well. To do this run (while the skule_vote environment is activated):
+If you are using miniconda, you can add these to your environment such that each time you `conda activate hackathon_site`, the variables will be sourced as well. To do this run (while the hackathon_site environment is activated):
 ```bash
 $ conda env config vars set DEBUG=1
 ```
